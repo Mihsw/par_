@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "name": "close-item",
+  "alias": "x",
+  "inputs": {
+    "id": {"type": "string", "required": true},
+    "state": {"type": "string", "default": "Done"}
+  },
+  "steps": [
+    {"command": "u", "resource": "work-item", "args": {"id": "${id}", "state": "${state}"}}
+  ]
+}

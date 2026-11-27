@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+root=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+jar="$root/target/plane-cli-1.0.0-runner.jar"
+[ -f "$jar" ] || { echo 'Build first: ./mvnw package' >&2; exit 1; }
+exec java -jar "$jar" "$@"

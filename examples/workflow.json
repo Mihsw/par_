@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "steps": [
+    {"command": "l", "resource": "work-items", "args": {"per_page": 5}, "as": "items"},
+    {"command": "get", "resource": "work-item", "args": {"id": {"$ref": "items/results/0/id"}}, "onSuccess": true}
+  ]
+}
